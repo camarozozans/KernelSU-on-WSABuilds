@@ -7,7 +7,7 @@
 > 参阅[x86_64支持](https://kernelsu.org/zh_CN/guide/x86_64-support.html)
 
 ## 使用
-从[此处](https://github.com/MustardChef/WSABuilds/releases)下载无magisk的构建版本
+从[此处](https://github.com/MustardChef/WSABuilds/releases/download/Windows_11_2407.40000.4.0_LTS_8/WSA_2407.40000.4.0_x64_Release-Nightly-NoGApps-NoAmazon.7z)下载无magisk的构建版本
 用[initrd-wsa-ksu.img](initrdLoader/initrd-wsa-ksu.img)替换 Tools/initrd.img
 双击run.bat安装
 
