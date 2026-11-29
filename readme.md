@@ -8,7 +8,7 @@
 
 ## 使用
 从[此处](https://github.com/MustardChef/WSABuilds/releases)下载无magisk的构建版本
-用[initrd-wsa-ksu.img](initLoader/initrd-wsa-ksu.img)替换 Tools/initrd.img
+用[initrd-wsa-ksu.img](initrdLoader/initrd-wsa-ksu.img)替换 Tools/initrd.img
 双击run.bat安装
 
 若无法使用请自行构建 initrd.img
