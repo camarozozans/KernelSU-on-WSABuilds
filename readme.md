@@ -1,0 +1,12 @@
+# KernelSU on WSABuilds
+
+一个基于 KernelSU 的 WSA root 方案；基于["WSABuilds"(https://github.com/MustardChef/WSABuilds)]修改
+
+> [!警告]
+> 该方案存在主动绕过或削弱一项用于防御推测执行漏洞的缓解措施。请勿在生产环境或者对侧信道安全有严格的要求下使用！
+> 参阅["x86_64支持(https://kernelsu.org/zh_CN/guide/x86_64-support.html)]
+
+## 使用
+从Releases下载后双击run.bat
+
+完整构建见 Fullbuild.md
