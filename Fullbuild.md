@@ -52,7 +52,7 @@ git -C ./KernelSU diff --stat
 
 ### 完整编译 WSA 内核构建树
 
-从["此处"(https://github.com/MustardChef/WSABuilds/releases)]下载无magisk的构建版本备用 (当前版本为 `WSA_2407.40000.4.0_x64` )
+从[此处](https://github.com/MustardChef/WSABuilds/releases)下载无magisk的构建版本备用 (当前版本为 `WSA_2407.40000.4.0_x64` )
 复制 `Tools/kernel` 到你看得到的的地方
 
 提取.config并放到ksu目录
