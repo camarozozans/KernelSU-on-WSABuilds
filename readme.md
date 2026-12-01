@@ -12,4 +12,4 @@
 双击run.bat安装
 
 若无法使用请自行构建 initrd.img
-完整构建见 Fullbuild.md
+完整构建见 [Fullbuild.md](Fullbuild.md)
